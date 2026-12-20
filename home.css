@@ -1,0 +1,179 @@
+/* 
+    #36ECDE  cyan
+    #00203F  navy
+    #E6E9EC  light gray
+    #2F2F2F  charcoal*/
+
+
+.top-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 25px;
+    color: black;
+}
+
+.navbar{
+    position: relative;
+
+}
+
+/* ===== Navbar  ===== */
+
+/* ----- Brand name ----- */
+
+.navbar-brand {
+    font-weight: 800;
+    font-size: 1.3rem;
+    color: #00203F;
+}
+
+.brand-accent {
+    color: #00879a;
+    font-weight: 600;
+}
+
+/* ----- Links ----- */
+
+.navbar-nav {
+    gap: 6px;
+}
+
+.navbar .nav-link {
+    position: relative;
+    font-weight: 500;
+    transition: 0.25s;
+}
+
+.navbar .nav-link:hover {
+    color: #00203F;
+}
+
+.navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 8px;
+    right: 8px;
+    bottom: 4px;
+    height: 2px;
+    background-color: #36ECDE;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover::after,
+.navbar .nav-link.active::after {
+    transform: scaleX(1);
+}
+
+/* ===== Page ===== */
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+.title {
+    text-align: center;
+}
+
+
+/* ===== Header: carousel ===== */
+
+.carousel-img {
+    height: 700px;
+    filter: brightness(55%);
+}
+
+.carousel-caption {
+    bottom: 30%;
+}
+
+
+.carousel-control-prev,
+.carousel-control-next {
+    top: 50%;
+    width: 52px;
+    height: 52px;
+    margin: 0 20px;
+    border-radius: 50%;
+    background-color: #00203F;
+    opacity: 1;
+    transform: translateY(-50%);
+    transition: 0.3s;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    background-color: #36ECDE;
+}
+
+
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border: none;
+    border-radius: 50%;
+}
+
+.carousel-indicators .active {
+    background-color: #36ECDE;
+}
+
+.card-hover {
+    transition: 0.3s;
+}
+
+
+.card-hover:hover {
+    transform: translateY(-6px);
+}
+
+.img-wrap {
+    height: 200px;
+    overflow: hidden;
+}
+
+.product-img {
+    width: 100%;
+    height: 100%;
+    transition: 0.5s;
+}
+
+.card-hover:hover .product-img {
+    transform: scale(1.07);
+}
+
+.carousel-item {
+    height: auto;
+}
+
+
+/* ===== Buttons ===== */
+
+.btn {
+    transition: 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+
+/* ===== Quick View pop-ups ===== */
+
+.modal-img {
+    height: 350px;
+}
+
+
+/* ===== Footer ===== */
+
+footer a {
+    transition: 0.2s;
+}
+
+footer li a:hover {
+    padding-left: 4px;
+}

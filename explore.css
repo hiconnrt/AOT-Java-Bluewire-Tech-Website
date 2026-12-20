@@ -1,0 +1,299 @@
+/* ===== Bluewire Tech colors =====
+    #36ECDE  cyan
+    #00203F  navy
+    #E6E9EC  light gray
+    #2F2F2F  charcoal
+   ================================ */
+
+
+/* ===== Back to top button ===== */
+
+.top-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 25px;
+    color: black;
+    text-decoration: none;
+}
+
+
+/* ===== Page ===== */
+
+body {
+    color: #2F2F2F;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+.text-navy {
+    color: #00203F;
+}
+
+.bg-cloud {
+    background-color: #E6E9EC;
+}
+
+/* Small label above each section title */
+.eyebrow {
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #00879a;
+}
+
+.eyebrow-light {
+    color: #36ECDE;
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #00203F;
+}
+
+
+/* ===== Header ===== */
+
+.explore-intro {
+    min-height: 55vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-jump {
+    border: 2px solid #00203F;
+    color: #00203F;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-jump:hover {
+    background-color: #00203F;
+    color: #36ECDE;
+}
+
+
+/* ===== Product cards ===== */
+
+.product-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 18px;
+    padding: 10px;
+    box-shadow: 0 4px 16px rgba(0, 32, 63, 0.1);
+    transition: 0.3s;
+}
+
+
+.product-card:hover {
+    transform: translateY(-6px);
+}
+
+.product-photo {
+    position: relative;
+    height: 200px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+
+.product-photo img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+
+.product-card:hover .product-photo img {
+    transform: scale(1.06);
+}
+
+
+.card-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 2;
+    font-size: 0.75rem;
+    padding: 6px 10px;
+    border-radius: 20px;
+}
+
+.product-info {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    text-align: center;
+    padding: 14px 6px 6px;
+}
+
+.product-name {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #00203F;
+}
+
+.price {
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.price-old {
+    color: #6c757d;
+    font-size: 0.95rem;
+}
+
+.price-sale {
+    color: #c62828;
+}
+
+
+.btn-view {
+    margin-top: auto;
+    background-color: #36ECDE;
+    color: #00203F;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.product-card:hover .btn-view {
+    background-color: #00203F;
+    color: #36ECDE;
+}
+
+
+/* ===== Featured Products ===== */
+
+.featured-section {
+    background-color: #00203F;
+}
+
+.badge-brand {
+    background-color: #36ECDE;
+    color: #00203F;
+}
+
+.card-featured {
+    flex-direction: row;
+    gap: 16px;
+    padding: 14px;
+}
+
+.card-featured .product-photo {
+    width: 50%;
+    height: 254px;
+}
+
+.card-featured .product-info {
+    justify-content: center;
+    text-align: left;
+}
+
+.card-featured .product-name {
+    font-size: 1.4rem;
+}
+
+.card-featured .btn-view {
+    margin-top: 0;
+    align-self: flex-start;
+}
+
+/* Big card: photo on top, info below */
+.card-featured-big {
+    flex-direction: column;
+}
+
+.card-featured-big .product-photo {
+    width: 100%;
+    height: 400px;
+}
+
+.card-featured-big .product-name {
+    font-size: 1.8rem;
+}
+
+
+/* ===== Trending Products ===== */
+
+.trend-strip {
+    overflow-x: auto;
+    padding-top: 10px;
+}
+
+/* Every trending card is the same width */
+.trend-item {
+    flex: 0 0 240px;
+}
+
+.badge-rank {
+    background-color: #00203F;
+    color: #36ECDE;
+}
+
+
+/* ===== Special Deals ===== */
+
+.deal-banner {
+    background-color: #36ECDE;
+    color: #00203F;
+}
+
+
+/* ----- Brand name ----- */
+
+.navbar-brand {
+    font-weight: 800;
+    font-size: 1.3rem;
+    color: #00203F;
+}
+
+.brand-accent {
+    color: #00879a;
+    font-weight: 600;
+}
+
+/* ----- Links ----- */
+
+.navbar-nav {
+    gap: 6px;
+}
+
+.navbar .nav-link {
+    position: relative;
+    font-weight: 500;
+    transition: 0.25s;
+}
+
+.navbar .nav-link:hover {
+    color: #00203F;
+}
+
+.navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 8px;
+    right: 8px;
+    bottom: 4px;
+    height: 2px;
+    background-color: #36ECDE;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover::after,
+.navbar .nav-link.active::after {
+    transform: scaleX(1);
+}
